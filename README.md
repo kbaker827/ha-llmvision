@@ -15,6 +15,8 @@
     </h2>
 </p>
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
   <p align="center">
     <a href="#features">🌟 Features </a>
     ·
